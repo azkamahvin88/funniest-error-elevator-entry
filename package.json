@@ -1,1 +1,1 @@
-{"description":"make.fun entry: Funniest Error Message for Real Life Wins — one single-sentence error message for mashing the elevator button","license":"MIT","name":"funniest-error-elevator-entry","private":true,"type":"module","version":"1.0.0"}
+{"description":"Funniest Error Message for Real Life Wins — Error 429, elevator edition","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"funniest-error-elevator-entry","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
